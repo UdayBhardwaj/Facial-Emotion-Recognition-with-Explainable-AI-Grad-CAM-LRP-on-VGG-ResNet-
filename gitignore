@@ -1,0 +1,37 @@
+# Model weights (too large for GitHub)
+*.pth
+*.pt
+*.ckpt
+
+# Dataset folders
+train/
+test/
+data/
+fer2013/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+*.ipynb
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temp
+*.log
+*.tmp
+runs/
+outputs/

@@ -1,0 +1,2 @@
+r_main = r_out × z_main  (z_main + z_skip)
+r_skip = r_out × z_skip  (z_main + z_skip)
